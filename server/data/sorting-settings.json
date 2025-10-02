@@ -1,0 +1,46 @@
+{
+  "fields": {
+    "name": true,
+    "subject": true,
+    "dueDate": true,
+    "createdAt": true,
+    "uploadedBy": false,
+    "editedBy": true,
+    "fileType": true
+  },
+  "order": "asc",
+  "options": {
+    "showSize": true,
+    "showTags": true,
+    "groupBySubject": false
+  },
+  "customFields": [
+    {
+      "id": "custom_1759362670910",
+      "name": "✏️ Змінено",
+      "enabled": true
+    }
+  ],
+  "availableStandardFields": [
+    {
+      "key": "name",
+      "label": "📝 Назва"
+    },
+    {
+      "key": "subject",
+      "label": "📚 Предмет"
+    },
+    {
+      "key": "dueDate",
+      "label": "📅 Термін здачі"
+    },
+    {
+      "key": "createdAt",
+      "label": "🕒 Створено"
+    },
+    {
+      "key": "fileType",
+      "label": "📄 Тип файлу"
+    }
+  ]
+}

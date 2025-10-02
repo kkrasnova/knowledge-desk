@@ -1,0 +1,376 @@
+[
+  {
+    "id": "math_hw_001",
+    "name": "math_homework.pdf",
+    "ext": "pdf",
+    "subject": "Math",
+    "fileType": "pdf",
+    "createdAt": "2025-10-01T23:00:00.000Z",
+    "modifiedAt": "2025-10-01T23:00:00.000Z",
+    "uploadedBy": "student",
+    "editedBy": "student",
+    "dueDate": "2025-10-15T00:00:00.000Z",
+    "tags": [
+      "homework",
+      "math",
+      "algebra"
+    ],
+    "size": 1024,
+    "checksum": "abc123"
+  },
+  {
+    "id": "physics_lab_003",
+    "name": "physics_lab_report.docx",
+    "ext": "docx",
+    "subject": "Physics",
+    "fileType": "document",
+    "createdAt": "2025-10-01T23:00:00.000Z",
+    "modifiedAt": "2025-10-01T23:00:00.000Z",
+    "uploadedBy": "student",
+    "editedBy": "student",
+    "dueDate": "2025-10-18T00:00:00.000Z",
+    "tags": [
+      "lab",
+      "physics",
+      "experiment"
+    ],
+    "size": 3072,
+    "checksum": "ghi789"
+  },
+  {
+    "id": "chem_notes_004",
+    "name": "chemistry_notes.txt",
+    "ext": "txt",
+    "subject": "Chemistry",
+    "fileType": "document",
+    "createdAt": "2025-10-01T23:00:00.000Z",
+    "modifiedAt": "2025-10-01T23:00:00.000Z",
+    "uploadedBy": "student",
+    "editedBy": "student",
+    "dueDate": "2025-10-22T00:00:00.000Z",
+    "tags": [
+      "notes",
+      "chemistry",
+      "organic"
+    ],
+    "size": 1536,
+    "checksum": "jkl012"
+  },
+  {
+    "id": "hist_essay_005",
+    "name": "history_essay.pdf",
+    "ext": "pdf",
+    "subject": "History",
+    "fileType": "pdf",
+    "createdAt": "2025-10-01T23:00:00.000Z",
+    "modifiedAt": "2025-10-01T23:00:00.000Z",
+    "uploadedBy": "student",
+    "editedBy": "student",
+    "dueDate": "2025-10-25T00:00:00.000Z",
+    "tags": [
+      "essay",
+      "history",
+      "world-war-2"
+    ],
+    "size": 2560,
+    "checksum": "mno345"
+  },
+  {
+    "id": "bio_diagram_006",
+    "name": "biology_diagram.png",
+    "ext": "png",
+    "subject": "Biology",
+    "fileType": "image",
+    "createdAt": "2025-10-01T23:00:00.000Z",
+    "modifiedAt": "2025-10-01T23:00:00.000Z",
+    "uploadedBy": "student",
+    "editedBy": "student",
+    "dueDate": "2025-10-28T00:00:00.000Z",
+    "tags": [
+      "diagram",
+      "biology",
+      "cell-structure"
+    ],
+    "size": 4096,
+    "checksum": "pqr678"
+  },
+  {
+    "id": "econ_pres_007",
+    "name": "economics_presentation.pptx",
+    "ext": "pptx",
+    "subject": "Economics",
+    "fileType": "presentation",
+    "createdAt": "2025-10-01T23:00:00.000Z",
+    "modifiedAt": "2025-10-01T23:00:00.000Z",
+    "uploadedBy": "student",
+    "editedBy": "student",
+    "dueDate": "2025-10-30T00:00:00.000Z",
+    "tags": [
+      "presentation",
+      "economics",
+      "market-structures"
+    ],
+    "size": 5120,
+    "checksum": "stu901"
+  },
+  {
+    "id": "lit_analysis_008",
+    "name": "literature_analysis.docx",
+    "ext": "docx",
+    "subject": "Literature",
+    "fileType": "document",
+    "createdAt": "2025-10-01T23:00:00.000Z",
+    "modifiedAt": "2025-10-01T23:00:00.000Z",
+    "uploadedBy": "student",
+    "editedBy": "student",
+    "dueDate": "2025-11-02T00:00:00.000Z",
+    "tags": [
+      "analysis",
+      "literature",
+      "shakespeare",
+      "hamlet"
+    ],
+    "size": 3584,
+    "checksum": "vwx234"
+  },
+  {
+    "id": "geo_map_009",
+    "name": "geography_map.jpg",
+    "ext": "jpg",
+    "subject": "Geography",
+    "fileType": "image",
+    "createdAt": "2025-10-01T23:00:00.000Z",
+    "modifiedAt": "2025-10-01T23:00:00.000Z",
+    "uploadedBy": "student",
+    "editedBy": "student",
+    "dueDate": "2025-11-05T00:00:00.000Z",
+    "tags": [
+      "map",
+      "geography",
+      "world-map"
+    ],
+    "size": 6144,
+    "checksum": "yza567"
+  },
+  {
+    "id": "art_port_010",
+    "name": "art_portfolio.pdf",
+    "ext": "pdf",
+    "subject": "Art",
+    "fileType": "pdf",
+    "createdAt": "2025-10-01T23:00:00.000Z",
+    "modifiedAt": "2025-10-01T23:00:00.000Z",
+    "uploadedBy": "student",
+    "editedBy": "student",
+    "dueDate": "2025-11-08T00:00:00.000Z",
+    "tags": [
+      "portfolio",
+      "art",
+      "digital-art"
+    ],
+    "size": 8192,
+    "checksum": "bcd890"
+  },
+  {
+    "id": "music_comp_011",
+    "name": "music_composition.mp3",
+    "ext": "mp3",
+    "subject": "Music",
+    "fileType": "other",
+    "createdAt": "2025-10-01T23:00:00.000Z",
+    "modifiedAt": "2025-10-01T23:00:00.000Z",
+    "uploadedBy": "student",
+    "editedBy": "student",
+    "dueDate": "2025-11-10T00:00:00.000Z",
+    "tags": [
+      "composition",
+      "music",
+      "electronic"
+    ],
+    "size": 12288,
+    "checksum": "efg123"
+  },
+  {
+    "id": "psych_res_012",
+    "name": "psychology_research.xlsx",
+    "ext": "xlsx",
+    "subject": "Psychology",
+    "fileType": "spreadsheet",
+    "createdAt": "2025-10-01T23:00:00.000Z",
+    "modifiedAt": "2025-10-01T23:00:00.000Z",
+    "uploadedBy": "student",
+    "editedBy": "student",
+    "dueDate": "2025-11-12T00:00:00.000Z",
+    "tags": [
+      "research",
+      "psychology",
+      "data-analysis"
+    ],
+    "size": 2048,
+    "checksum": "hij456"
+  },
+  {
+    "id": "cs_proj_013",
+    "name": "computer_science_project.zip",
+    "ext": "zip",
+    "subject": "Computer Science",
+    "fileType": "archive",
+    "createdAt": "2025-10-01T23:00:00.000Z",
+    "modifiedAt": "2025-10-01T23:00:00.000Z",
+    "uploadedBy": "student",
+    "editedBy": "student",
+    "dueDate": "2025-11-15T00:00:00.000Z",
+    "tags": [
+      "project",
+      "web-development",
+      "portfolio"
+    ],
+    "size": 16384,
+    "checksum": "klm789"
+  },
+  {
+    "id": "phil_essay_014",
+    "name": "philosophy_essay.pdf",
+    "ext": "pdf",
+    "subject": "Philosophy",
+    "fileType": "pdf",
+    "createdAt": "2025-10-01T23:00:00.000Z",
+    "modifiedAt": "2025-10-01T23:00:00.000Z",
+    "uploadedBy": "student",
+    "editedBy": "student",
+    "dueDate": "2025-11-18T00:00:00.000Z",
+    "tags": [
+      "essay",
+      "philosophy",
+      "ethics"
+    ],
+    "size": 3072,
+    "checksum": "nop012"
+  },
+  {
+    "id": "dmu7tj9jh",
+    "name": "2025-09-27 23.25.59.jpg",
+    "ext": "jpg",
+    "subject": "📖 Література",
+    "fileType": "image",
+    "createdAt": "2025-10-01T23:25:44.602Z",
+    "modifiedAt": "2025-10-02T00:20:08.086Z",
+    "uploadedBy": "teacher",
+    "editedBy": "teacher",
+    "dueDate": "2025-10-25T00:00:00.000Z",
+    "tags": [
+      "книга"
+    ],
+    "size": 138482
+  },
+  {
+    "id": "gkjr90v22",
+    "name": "Ð¡Ð½Ð¸Ð¼Ð¾Ðº ÑÐºÑÐ°Ð½Ð° 2025-09-28 Ð² 00.16.07.png",
+    "ext": "png",
+    "subject": "📜 Історія",
+    "fileType": "image",
+    "createdAt": "2025-10-01T23:51:50.470Z",
+    "modifiedAt": "2025-10-01T23:51:50.470Z",
+    "uploadedBy": "admin",
+    "editedBy": "admin",
+    "dueDate": "2025-10-16",
+    "tags": [
+      "пор"
+    ],
+    "size": 2561107
+  },
+  {
+    "id": "yfznjs6lh",
+    "name": "Figure_111.png",
+    "ext": "png",
+    "subject": "Other",
+    "fileType": "image",
+    "createdAt": "2025-10-02T00:10:19.595Z",
+    "modifiedAt": "2025-10-02T00:10:19.595Z",
+    "uploadedBy": "admin",
+    "editedBy": "admin",
+    "dueDate": "2025-10-17",
+    "tags": [
+      "пуми"
+    ],
+    "size": 79327
+  },
+  {
+    "id": "vvnwg84sw",
+    "name": "Ð¡ÐµÑÑÐ¸ÑÑÐºÐ°Ñ.pdf",
+    "ext": "pdf",
+    "subject": "Other",
+    "fileType": "pdf",
+    "createdAt": "2025-10-02T00:12:12.255Z",
+    "modifiedAt": "2025-10-02T00:12:12.255Z",
+    "uploadedBy": "admin",
+    "editedBy": "admin",
+    "dueDate": "2025-10-10",
+    "tags": [
+      "мск"
+    ],
+    "size": 3659086
+  },
+  {
+    "id": "wlxxz2ylo",
+    "name": "Ð£ÐÐ ÐÐÐÐ.pdf",
+    "ext": "pdf",
+    "subject": "Other",
+    "fileType": "pdf",
+    "createdAt": "2025-10-02T00:13:33.570Z",
+    "modifiedAt": "2025-10-02T00:13:33.570Z",
+    "uploadedBy": "admin",
+    "editedBy": "admin",
+    "dueDate": "2025-10-02",
+    "tags": [
+      "па"
+    ],
+    "size": 5924883
+  },
+  {
+    "id": "4o354jsuq",
+    "name": "IMG1042.PNG",
+    "ext": "png",
+    "subject": "Other",
+    "fileType": "image",
+    "createdAt": "2025-10-02T00:14:19.041Z",
+    "modifiedAt": "2025-10-02T00:14:19.041Z",
+    "uploadedBy": "admin",
+    "editedBy": "admin",
+    "dueDate": "2025-10-09",
+    "tags": [
+      "ффыф"
+    ],
+    "size": 253054
+  },
+  {
+    "id": "0e4olvexn",
+    "name": "ÐÐ¾ÐºÑÐ¼ÐµÐ½Ñ Ð±ÐµÐ· Ð½Ð°Ð·Ð²Ð¸.txt",
+    "ext": "txt",
+    "subject": "Other",
+    "fileType": "document",
+    "createdAt": "2025-10-02T00:28:58.568Z",
+    "modifiedAt": "2025-10-02T00:28:58.568Z",
+    "uploadedBy": "admin",
+    "editedBy": "admin",
+    "dueDate": "2025-10-03",
+    "tags": [
+      "документ"
+    ],
+    "size": 15
+  },
+  {
+    "id": "s2s45vm4q",
+    "name": "test.html",
+    "ext": "html",
+    "subject": "Test Subject",
+    "fileType": "code",
+    "createdAt": "2025-10-02T00:50:54.445Z",
+    "modifiedAt": "2025-10-02T00:50:54.445Z",
+    "uploadedBy": "Unknown",
+    "editedBy": "Unknown",
+    "dueDate": "2025-12-31",
+    "tags": [],
+    "size": 12
+  }
+]

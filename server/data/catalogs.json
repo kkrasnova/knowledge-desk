@@ -1,0 +1,205 @@
+{
+  "subjects": [
+    {
+      "id": "programming",
+      "name": "💻 Програмування",
+      "color": "#3B82F6"
+    },
+    {
+      "id": "math",
+      "name": "🧮 Математика",
+      "color": "#10B981"
+    },
+    {
+      "id": "physics",
+      "name": "⚛️ Фізика",
+      "color": "#F59E0B"
+    },
+    {
+      "id": "economics",
+      "name": "💰 Економіка",
+      "color": "#8B5CF6"
+    },
+    {
+      "id": "history",
+      "name": "📜 Історія",
+      "color": "#EF4444"
+    },
+    {
+      "id": "literature",
+      "name": "📖 Література",
+      "color": "#06B6D4"
+    },
+    {
+      "id": "other",
+      "name": "📄 Інше",
+      "color": "#6B7280"
+    },
+    {
+      "id": "🎨_дизайн",
+      "name": "🎨 Дизайн",
+      "color": "#FF6B6B"
+    }
+  ],
+  "tags": [
+    {
+      "id": "important",
+      "name": "Важливий",
+      "color": "#EF4444"
+    },
+    {
+      "id": "project",
+      "name": "Проект",
+      "color": "#8B5CF6"
+    },
+    {
+      "id": "homework",
+      "name": "Домашнє завдання",
+      "color": "#10B981"
+    },
+    {
+      "id": "exam",
+      "name": "Екзамен",
+      "color": "#F59E0B"
+    },
+    {
+      "id": "lecture",
+      "name": "Лекція",
+      "color": "#3B82F6"
+    },
+    {
+      "id": "practice",
+      "name": "Практика",
+      "color": "#06B6D4"
+    }
+  ],
+  "fileTypes": [
+    {
+      "id": "pdf",
+      "name": "PDF",
+      "extensions": [
+        "pdf"
+      ],
+      "color": "#EF4444"
+    },
+    {
+      "id": "image",
+      "name": "Зображення",
+      "extensions": [
+        "jpg",
+        "jpeg",
+        "png",
+        "gif",
+        "bmp"
+      ],
+      "color": "#10B981"
+    },
+    {
+      "id": "document",
+      "name": "Документ",
+      "extensions": [
+        "doc",
+        "docx",
+        "txt",
+        "rtf"
+      ],
+      "color": "#3B82F6"
+    },
+    {
+      "id": "spreadsheet",
+      "name": "Таблиця",
+      "extensions": [
+        "xls",
+        "xlsx",
+        "csv"
+      ],
+      "color": "#8B5CF6"
+    },
+    {
+      "id": "presentation",
+      "name": "Презентація",
+      "extensions": [
+        "ppt",
+        "pptx"
+      ],
+      "color": "#F59E0B"
+    },
+    {
+      "id": "code",
+      "name": "Код",
+      "extensions": [
+        "js",
+        "ts",
+        "py",
+        "java",
+        "cpp",
+        "c",
+        "html",
+        "css"
+      ],
+      "color": "#06B6D4"
+    },
+    {
+      "id": "archive",
+      "name": "Архів",
+      "extensions": [
+        "zip",
+        "rar",
+        "7z",
+        "tar",
+        "gz"
+      ],
+      "color": "#6B7280"
+    },
+    {
+      "id": "picture",
+      "name": "🖼️ Зображення (Picture)",
+      "extensions": [
+        "jpg",
+        "jpeg",
+        "png",
+        "gif",
+        "bmp",
+        "svg",
+        "webp",
+        "tiff"
+      ],
+      "color": "#FF6B6B",
+      "specialType": "picture",
+      "realInvl": {
+        "min": 0.0,
+        "max": 100.0,
+        "step": 0.1
+      }
+    },
+    {
+      "id": "email",
+      "name": "📧 Email",
+      "extensions": [
+        "email"
+      ],
+      "color": "#8B5CF6",
+      "specialType": "email",
+      "enumValues": [
+        "student@university.edu",
+        "teacher@university.edu",
+        "admin@university.edu"
+      ]
+    },
+    {
+      "id": "charInvl",
+      "name": "🔤 Символьний інтервал (charInvl)",
+      "extensions": [
+        "char"
+      ],
+      "color": "#F59E0B",
+      "specialType": "charInvl",
+      "charInvl": {
+        "minLength": 1,
+        "maxLength": 255,
+        "pattern": "[A-Za-z0-9_\\-\\s]+",
+        "description": "Символьний рядок з інтервалом довжини"
+      }
+    }
+  ]
+}

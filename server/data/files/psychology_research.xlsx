@@ -1,0 +1,21 @@
+Excel Spreadsheet - Psychology Research Data
+Title: "Memory and Learning Study"
+
+Data Columns:
+- Participant ID
+- Age
+- Gender
+- Test Score (Pre)
+- Test Score (Post)
+- Improvement %
+- Study Hours
+- Sleep Hours
+
+Sample Data:
+P001, 20, F, 65, 78, 20%, 15, 8
+P002, 22, M, 58, 72, 24%, 18, 7
+P003, 19, F, 71, 85, 20%, 12, 9
+
+Due date: 2025-11-12
+Subject: Psychology
+Tags: research, psychology, data-analysis

@@ -1,0 +1,21 @@
+Chemistry Notes - Organic Chemistry
+Chapter 1: Introduction to Organic Compounds
+
+1. Hydrocarbons
+   - Alkanes: Single bonds (CnH2n+2)
+   - Alkenes: Double bonds (CnH2n)
+   - Alkynes: Triple bonds (CnH2n-2)
+
+2. Functional Groups
+   - Alcohols: -OH
+   - Aldehydes: -CHO
+   - Ketones: -CO-
+   - Carboxylic acids: -COOH
+
+3. Nomenclature
+   - IUPAC naming system
+   - Common names for simple compounds
+
+Due date: 2025-10-22
+Subject: Chemistry
+Tags: notes, chemistry, organic

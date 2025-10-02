@@ -1,0 +1,59 @@
+{
+  "name": "knowledge-desk-desktop",
+  "version": "1.0.0",
+  "description": "KnowledgeDesk Desktop Application",
+  "main": "dist/main.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\" \"wait-on http://localhost:3001 && electron .\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build": "npm run build:server && npm run build:client && npm run build:electron",
+    "build:server": "cd server && npm run build",
+    "build:client": "cd client && npm run build",
+    "build:electron": "tsc -p electron/tsconfig.json",
+    "start": "electron .",
+    "clean": "./clean.sh",
+    "clean:all": "./clean.sh && rm -rf node_modules server/node_modules client/node_modules",
+    "reinstall": "npm run clean:all && ./install-deps.sh",
+    "dist": "npm run build && electron-builder",
+    "dist:win": "npm run build && electron-builder --win",
+    "dist:mac": "npm run build && electron-builder --mac",
+    "dist:linux": "npm run build && electron-builder --linux",
+    "test": "cd client && npm test && cd ../server && npm test",
+    "test:client": "cd client && npm test",
+    "test:server": "cd server && npm test"
+  },
+  "dependencies": {
+    "electron": "^28.0.0",
+    "concurrently": "^8.2.2",
+    "wait-on": "^7.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "electron-builder": "^24.6.4",
+    "typescript": "^5.3.3"
+  },
+  "build": {
+    "appId": "com.knowledgedesk.app",
+    "productName": "KnowledgeDesk",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "server/dist/**/*",
+      "server/node_modules/**/*",
+      "client/dist/**/*",
+      "node_modules/**/*"
+    ],
+    "mac": {
+      "category": "public.app-category.productivity"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "linux": {
+      "target": "AppImage"
+    }
+  }
+}

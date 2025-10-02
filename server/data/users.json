@@ -1,0 +1,77 @@
+[
+  {
+    "id": "1",
+    "username": "admin",
+    "email": "admin@knowledge-desk.com",
+    "password": "admin123",
+    "fullName": "Administrator",
+    "role": "admin",
+    "createdAt": "2025-09-19T15:00:00.000Z",
+    "lastLogin": "2025-09-19T15:30:00.000Z",
+    "provider": "local",
+    "preferences": {
+      "theme": "light",
+      "defaultSubject": "Programming",
+      "favoriteSubjects": ["Programming", "Math"],
+      "defaultColumns": ["name", "ext", "subject", "dueDate", "createdAt", "uploadedBy", "actions"],
+      "notifications": {
+        "email": true,
+        "push": true,
+        "newMaterials": true,
+        "dueDateReminders": true
+      },
+      "language": "en",
+      "timezone": "UTC"
+    }
+  },
+  {
+    "id": "2", 
+    "username": "student",
+    "email": "student@university.edu",
+    "password": "student123",
+    "fullName": "Student User",
+    "role": "student",
+    "createdAt": "2025-09-19T14:00:00.000Z",
+    "lastLogin": "2025-09-19T15:25:00.000Z",
+    "provider": "local",
+    "preferences": {
+      "theme": "dark",
+      "defaultSubject": "Math",
+      "favoriteSubjects": ["Math", "Economics"],
+      "defaultColumns": ["name", "ext", "subject", "dueDate", "createdAt", "actions"],
+      "notifications": {
+        "email": false,
+        "push": true,
+        "newMaterials": true,
+        "dueDateReminders": true
+      },
+      "language": "en",
+      "timezone": "UTC"
+    }
+  },
+  {
+    "id": "3",
+    "username": "teacher",
+    "email": "teacher@university.edu", 
+    "password": "teacher123",
+    "fullName": "Teacher User",
+    "role": "teacher",
+    "createdAt": "2025-09-19T13:00:00.000Z",
+    "lastLogin": "2025-09-19T15:20:00.000Z",
+    "provider": "local",
+    "preferences": {
+      "theme": "auto",
+      "defaultSubject": "Programming",
+      "favoriteSubjects": ["Programming", "Math", "Economics"],
+      "defaultColumns": ["name", "ext", "subject", "dueDate", "createdAt", "modifiedAt", "uploadedBy", "editedBy", "actions"],
+      "notifications": {
+        "email": true,
+        "push": true,
+        "newMaterials": true,
+        "dueDateReminders": true
+      },
+      "language": "en",
+      "timezone": "UTC"
+    }
+  }
+]
